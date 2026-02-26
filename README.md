@@ -1,16 +1,182 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# 🌿 KalaMitra – Where Art Meets Growth
 
-Currently, two official plugins are available:
+KalaMitra is an AI-powered digital platform designed to help Indian artisans and sustainable creators grow their businesses online.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+It helps creators:
 
-## React Compiler
+- Convert raw product descriptions into professional e-commerce listings  
+- Generate investor-ready business pitches  
+- Get guidance on selling on platforms like Amazon and Flipkart  
+- Manage products through a simple dashboard  
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🚀 Tech Stack (Frontend)
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React (Vite)
+- Tailwind CSS
+- React Router DOM
+- Axios
+- Modern pastel UI (Light Yellow, Light Green, Light Blue theme)
+
+---
+
+## 📂 Project Structure
+
+```
+
+kalamitra/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── pages/
+│   ├── services/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── tailwind.config.js
+├── postcss.config.js
+├── vite.config.js
+├── package.json
+└── README.md
+
+```
+
+---
+
+## ⚙️ How to Run This Project Locally
+
+### 1️⃣ Clone the Repository
+
+```
+
+git clone [https://github.com/Swatip03/kalamitra.git](https://github.com/Swatip03/kalamitra.git)
+
+```
+
+Move inside the folder:
+
+```
+
+cd kalamitra
+
+```
+
+---
+
+### 2️⃣ Install Dependencies
+
+```
+
+npm install
+
+```
+
+---
+
+### 3️⃣ Setup Environment Variables
+
+Create a `.env` file in the root directory and add:
+
+```
+
+VITE_API_URL=[http://localhost:5000](http://localhost:5000)
+
+```
+
+(Change backend URL if needed.)
+
+---
+
+### 4️⃣ Start the Development Server
+
+```
+
+npm run dev
+
+```
+
+Open in browser:
+
+```
+
+[http://localhost:5173](http://localhost:5173)
+
+```
+
+---
+
+## 🎨 UI Theme
+
+The UI is designed with:
+
+- Soft pastel tones
+- Slightly deeper background for contrast
+- Rounded cards
+- Soft shadows
+- Smooth animations
+
+Primary color theme includes:
+- Light Yellow
+- Light Green
+- Light Blue
+- Soft neutral background
+
+---
+
+## 📌 Main Pages
+
+- Home Page (Landing)
+- Login / Signup
+- Dashboard
+- Add Product
+- AI Improved Listing
+- Investor Pitch Generator
+- Selling Guidance Page
+
+---
+
+## 🔐 Environment Variables
+
+Frontend requires:
+
+```
+
+VITE_API_URL
+
+```
+
+⚠️ API keys (OpenAI, MongoDB) must be stored in the backend, not in the frontend.
+
+---
+
+## 🛠 Future Improvements
+
+- Authentication integration
+- Protected routes
+- Backend API connection
+- Marketplace recommendation logic
+- PDF export for listings
+- Deployment (Vercel / Netlify)
+
+---
+
+## 👩‍💻 Author
+
+Developed by Swati Priyambda  
+GitHub: https://github.com/Swatip03
+```
+
+---
+
+After pasting it, run:
+
+```
+git add README.md
+git commit -m "Added README documentation"
+git push
+```
+
